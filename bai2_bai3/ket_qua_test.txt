@@ -1,0 +1,48 @@
+test_at_threshold_no_discount (test_v1.TestAutomaticDiscount.test_at_threshold_no_discount) ... ok
+test_capped_at_70000 (test_v1.TestAutomaticDiscount.test_capped_at_70000) ... ok
+test_just_above_threshold (test_v1.TestAutomaticDiscount.test_just_above_threshold) ... ok
+test_not_applied_on_shipping (test_v1.TestAutomaticDiscount.test_not_applied_on_shipping) ... ok
+test_rounds_down (test_v1.TestAutomaticDiscount.test_rounds_down) ... ok
+test_file_and_stdin_give_same_output (test_v1.TestCLI.test_file_and_stdin_give_same_output) ... ok
+test_random (test_v1.TestInvariants.test_random) ... ok
+test_sample_v1 (test_v1.TestSample.test_sample_v1) ... ok
+test_below_free_ship (test_v1.TestShipping.test_below_free_ship) ... ok
+test_free_ship_at_threshold (test_v1.TestShipping.test_free_ship_at_threshold) ... ok
+test_free_ship_uses_subtotal_before_discount (test_v1.TestShipping.test_free_ship_uses_subtotal_before_discount) ... ok
+test_bad_id_and_non_object (test_v1.TestValidation.test_bad_id_and_non_object) ... ok
+test_bad_item_does_not_stop_array (test_v1.TestValidation.test_bad_item_does_not_stop_array) ... ok
+test_bad_shipping (test_v1.TestValidation.test_bad_shipping) ... ok
+test_bad_subtotal (test_v1.TestValidation.test_bad_subtotal) ... ok
+test_bad_voucher (test_v1.TestValidation.test_bad_voucher) ... ok
+test_boundaries_valid (test_v1.TestValidation.test_boundaries_valid) ... ok
+test_extra_fields_ignored (test_v1.TestValidation.test_extra_fields_ignored) ... ok
+test_missing_fields (test_v1.TestValidation.test_missing_fields) ... ok
+test_at_threshold_cut_by_cap (test_v1.TestVoucher.test_at_threshold_cut_by_cap) ... ok
+test_below_voucher_threshold (test_v1.TestVoucher.test_below_voucher_threshold) ... ok
+test_big_order (test_v1.TestVoucher.test_big_order) ... ok
+test_cap_just_below_full_voucher (test_v1.TestVoucher.test_cap_just_below_full_voucher) ... ok
+test_full_voucher (test_v1.TestVoucher.test_full_voucher) ... ok
+test_voucher_false (test_v1.TestVoucher.test_voucher_false) ... ok
+test_file_and_stdin_give_same_output (test_v2.TestCLI.test_file_and_stdin_give_same_output) ... ok
+test_auto_cap_on_eligible (test_v2.TestEligibleRules.test_auto_cap_on_eligible) ... ok
+test_auto_discount_uses_eligible (test_v2.TestEligibleRules.test_auto_discount_uses_eligible) ... ok
+test_combined_cap_uses_eligible (test_v2.TestEligibleRules.test_combined_cap_uses_eligible) ... ok
+test_eligible_zero (test_v2.TestEligibleRules.test_eligible_zero) ... ok
+test_free_ship_still_uses_subtotal (test_v2.TestEligibleRules.test_free_ship_still_uses_subtotal) ... ok
+test_voucher_threshold_uses_eligible (test_v2.TestEligibleRules.test_voucher_threshold_uses_eligible) ... ok
+test_bad_eligible_values (test_v2.TestEligibleValidation.test_bad_eligible_values) ... ok
+test_bad_item_does_not_stop_array (test_v2.TestEligibleValidation.test_bad_item_does_not_stop_array) ... ok
+test_eligible_boundaries_valid (test_v2.TestEligibleValidation.test_eligible_boundaries_valid) ... ok
+test_eligible_greater_than_subtotal (test_v2.TestEligibleValidation.test_eligible_greater_than_subtotal) ... ok
+test_eligible_missing (test_v2.TestEligibleValidation.test_eligible_missing) ... ok
+test_old_rules_still_validated (test_v2.TestEligibleValidation.test_old_rules_still_validated) ... ok
+test_random (test_v2.TestInvariants.test_random) ... ok
+test_boundaries (test_v2.TestRegressionAgainstV1.test_boundaries) ... ok
+test_random (test_v2.TestRegressionAgainstV1.test_random) ... ok
+test_sample_v1_with_eligible (test_v2.TestRegressionAgainstV1.test_sample_v1_with_eligible) ... ok
+test_sample_v2 (test_v2.TestSample.test_sample_v2) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 0.511s
+
+OK
